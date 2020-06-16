@@ -1,0 +1,1 @@
+[Markdown Syntax](https://www.ionos.com/digitalguide/websites/web-development/markdown/#:~:text=In%20order%20to%20create%20a,~~This%20text%20is%20struckthrough.)
