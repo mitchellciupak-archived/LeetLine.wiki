@@ -1,0 +1,1 @@
+[Python CLI Tutorial #1](https://trstringer.com/easy-and-nice-python-cli/)
