@@ -2,9 +2,12 @@
 
 [File I/O in Python](https://www.guru99.com/reading-and-writing-files-in-python.html)
 
-[Pickle Intro](https://www.youtube.com/watch?v=2Tw39kZIbhs&t=29s)
+## Pickel
+[Pickle Docs](https://docs.python.org/3/library/pickle.html#pickling-class-instances)
 
-[Pickle Demos](https://www.youtube.com/watch?v=Pl4Hp8qwwes)
+[Pickle Demo](https://www.youtube.com/watch?v=2Tw39kZIbhs&t=29s)
+
+[Pickle Demo](https://www.youtube.com/watch?v=Pl4Hp8qwwes)
 
 [CLI](https://code.visualstudio.com/docs/python/python-tutorial)
 
