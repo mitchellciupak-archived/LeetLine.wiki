@@ -13,7 +13,7 @@ cd .. - go back/up one folder
 
 2. git clone <link>
  
-#### Create a Branch
+### Create a Branch
      git branch <feature_featureName, hotfix_HotFixID>
      git checkout <feature_featureName, hotfix_HotFixID>
 
