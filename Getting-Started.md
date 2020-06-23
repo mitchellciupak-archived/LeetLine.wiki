@@ -1,5 +1,3 @@
-#Getting Started
-
 ## Command Line Directory Movement 
 ls - list all contents of a folder
 
