@@ -1,1 +1,7 @@
 [Python CLI Tutorial #1](https://trstringer.com/easy-and-nice-python-cli/)
+
+[Python CLI Example #1](https://www.youtube.com/watch?v=t51bT7WbeCM&list=WL&index=5&t=718s)
+
+[Python -> EXE](https://www.youtube.com/watch?v=t51bT7WbeCM&list=WL&index=4)
+
+[Python -> Linux EXE](https://www.youtube.com/watch?v=9CTmC5Y7QeM&list=WL&index=3)
